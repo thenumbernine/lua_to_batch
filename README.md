@@ -1,6 +1,6 @@
-## Lua to Windows Batch Translator
+[![BuyMeACoffee](https://img.shields.io/badge/BuyMeA-Coffee-tan.svg)](https://buymeacoffee.com/thenumbernine)<br>
 
-[![Donate via Stripe](https://img.shields.io/badge/Donate-Stripe-green.svg)](https://buy.stripe.com/00gbJZ0OdcNs9zi288)<br>
+## Lua to Windows Batch Translator
 
 Batch scripting is a train wreck.
 Logical operators are missing.
@@ -22,8 +22,8 @@ depends upon:
 - https://github.com/thenumbernine/lua-ext
 
 Still TODO:
-- support for inline and lambda functions 
--  keep track of what vars are in scope when a function is moved 
+- support for inline and lambda functions
+-  keep track of what vars are in scope when a function is moved
 -  local functions won't respect the local scope
 - scope of local variables isn't respected
 - breaking apart boolean expressions of statements into preceding temporary statements, and using them in either conditions or assignment
